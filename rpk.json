@@ -1,0 +1,7 @@
+{
+  "extra" : [
+    "scripts",
+    "lib/unicode-line_break/lib/unicode/line_break/core/ucd_east_asian_width.json",
+    "lib/unicode-line_break/lib/unicode/line_break/core/ucd_line_break.json"
+  ]
+}
